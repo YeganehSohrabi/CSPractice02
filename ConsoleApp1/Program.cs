@@ -1,11 +1,9 @@
 ﻿//Yeganeh Sohrabi
-//in barnameh tool va arz mostatil migirad va mohit o masahat ra namayesh midahad
+//in barnameh shoa dayereh migirad va mohit o masahat ra namayesh midahad
 Console.Clear();
-Console.Write("width: ");
-var width=Convert.ToDouble(Console.ReadLine());
-Console.Write("length: ");
-var length=Convert.ToDouble(Console.ReadLine());
-var primeter=(length+width)*2;
-var area=length*width;
-Console.WriteLine("Primeter: "+ primeter);
-Console.WriteLine("Area: "+ area);
+Console.Write("Radius: ");
+var radius=Convert.ToDouble(Console.ReadLine());
+Console.Write("Environment: ");
+Console.WriteLine(2*3.14*radius);
+Console.Write("Area: ");
+Console.WriteLine(3.14*radius*radius);
